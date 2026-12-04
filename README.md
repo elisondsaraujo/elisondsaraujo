@@ -78,7 +78,6 @@ I am currently expanding my expertise in Spring Boot, relational databases, appl
 
 **Descomplica Faculdade Digital**  
 Analysis and Systems Development  
-Software Development  
 Expected completion: 2028
 
 ## Licenses and Certifications
