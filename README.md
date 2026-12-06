@@ -5,7 +5,7 @@
 <h1 align="center">Elison Araujo</h1>
 
 <p align="center">
-  <strong>Back-end Developer | Java | Kotlin | Spring Boot | SQL | RabbitMQ | REST APIs | AI | Linux</strong>
+  <strong>Back-end Developer | Java | Kotlin | Spring Boot | Ktor | SQL | RabbitMQ | REST APIs | Post-Quantum Cryptography | AI | Linux</strong>
 </p>
 
 ---
@@ -20,6 +20,11 @@ I believe that good software engineering goes beyond simply making an applicatio
 
 I am currently expanding my expertise in Spring Boot, relational databases, application architecture, and secure software development.
 
+## Featured Projects
+
+- **[Vendi](https://github.com/elisondsaraujo/App-backend-em-Kotlin)** — Sales management app in production: Kotlin + Ktor + SQLite, with login (email, Google, Apple), CSV/Excel import and export, and OneDrive sync.
+- **[criptografia-pos-quantica](https://github.com/elisondsaraujo/criptografia-pos-quantica)** — Post-quantum cryptography in Kotlin: hybrid X25519 + ML-KEM-768 key exchange with AES-256-GCM and ML-DSA-65 signatures (Bouncy Castle).
+
 ## Technical Skills
 
 ### Programming Languages
@@ -27,27 +32,26 @@ I am currently expanding my expertise in Spring Boot, relational databases, appl
 - Kotlin
 - Python
 - JavaScript
-- CSS
 
 ### Back-end Development
-- Back-end Development
-- Full-stack Development
-- Web Application Development
 - Spring Boot
+- Ktor
 - REST APIs
 - RabbitMQ
-- Service Registry
+- SQL
+- SQLite
 
 ### Front-end Development
-- Front-end Development
-- Web Application Development
 - JavaScript
 - CSS
 
-### Cybersecurity, AI and Engineering Practices
+### Cybersecurity and AI
 - Cybersecurity
+- Post-Quantum Cryptography
 - Artificial Intelligence
 - DevSecOps
+
+### Engineering Practices
 - DevOps
 - GitOps
 - Continuous Integration and Continuous Delivery (CI/CD)
@@ -60,42 +64,15 @@ I am currently expanding my expertise in Spring Boot, relational databases, appl
 - GitHub
 - GitLab
 
-### Professional Skills
-- Soft Skills
-- Interpersonal Skills
-- Leadership
-- Communication
-- Growth Mindset
-
-## Services
-
-- Database Development
-- Application Development
-- Software Testing
-- IT Consulting
-
 ## Education
 
 **Descomplica Faculdade Digital**  
 Analysis and Systems Development  
 Expected completion: 2028
 
-## Licenses and Certifications
-
-The following certifications are visible in the provided profile screenshot:
-
-- Santander - Cybersecurity (DIO)
-- Java
-
-The profile indicates 5 licenses and certifications in total, but the remaining entries and the full details of the Java certification are not visible in the screenshot.
-
-## Professional Experience
-
-The experience section in the provided screenshot does not show a readable job title or company name. Add verified role and company details here when available.
-
 ## Areas of Interest
 
-Back-end engineering, Java and Kotlin development, cybersecurity, secure application development, software architecture, REST APIs, relational databases, and continuous improvement.
+Back-end engineering, Java and Kotlin development, cybersecurity, post-quantum cryptography, secure application development, software architecture, REST APIs, relational databases, and continuous improvement.
 
 ---
 
