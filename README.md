@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Elison Araujo - Back-end Developer" width="100%">
+  <img src="assets/profile-banner.svg" alt="Elison Araujo - Back-end Developer" width="100%">
 </div>
 
 <h1 align="center">Elison Araujo</h1>

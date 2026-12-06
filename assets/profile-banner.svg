@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Elison Araujo - Back-end Developer">
+  <title>Elison Araujo - Back-end Developer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="55%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="180" fill="#10b981" fill-opacity="0.07"/>
+  <circle cx="110" cy="280" r="150" fill="#10b981" fill-opacity="0.06"/>
+  <circle cx="1050" cy="40" r="120" fill="#10b981" fill-opacity="0.05"/>
+  <text x="600" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="8" fill="#ffffff">ELISON ARAUJO</text>
+  <rect x="520" y="162" width="160" height="3" rx="1.5" fill="#34d399"/>
+  <text x="600" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" letter-spacing="9" fill="#34d399">BACK-END DEVELOPER</text>
+</svg>
