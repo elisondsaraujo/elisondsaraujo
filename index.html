@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elison Araujo — Back-end Developer</title>
+<meta name="description" content="Elison Araujo — Back-end Developer. Java, Kotlin, Spring Boot, Ktor, SQL, RabbitMQ, REST APIs, Post-Quantum Cryptography, AI, Linux.">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0b1220;
+    --surface: #111a2e;
+    --surface-2: #16213a;
+    --text: #e8edf5;
+    --muted: #9aa7bd;
+    --accent: #34d399;
+    --accent-dim: #065f46;
+    --border: #22304d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 64px; }
+  header img.banner {
+    display: block;
+    width: 100%;
+    border-radius: 0 0 16px 16px;
+  }
+  h1 { font-size: 2.4rem; margin: 32px 0 4px; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); font-size: 1.05rem; margin: 0 0 8px; }
+  .tagline strong { color: var(--text); font-weight: 600; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .chips li {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  section { margin-top: 48px; }
+  h2 { font-size: 1.3rem; margin: 0 0 16px; letter-spacing: -0.01em; }
+  p { margin: 0 0 12px; color: var(--muted); }
+  p strong { color: var(--text); }
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+  .card h3 a { color: var(--text); text-decoration: none; }
+  .card h3 a:hover { color: var(--accent); }
+  .card p { flex: 1; font-size: 0.95rem; }
+  .card .stack { font-size: 0.82rem; color: var(--muted); margin: 12px 0; }
+  .card .links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.9rem; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="banner" src="assets/profile-banner.svg" alt="Elison Araujo — Back-end Developer">
+    <h1>Elison Araujo</h1>
+    <p class="tagline"><strong>Back-end Developer</strong> — focused on back-end software engineering: structured applications, REST APIs, and software architecture, with maintainability, performance, reliability, and security throughout the development process.</p>
+    <ul class="chips">
+      <li>Java</li>
+      <li>Kotlin</li>
+      <li>Spring Boot</li>
+      <li>Ktor</li>
+      <li>SQL</li>
+      <li>RabbitMQ</li>
+      <li>REST APIs</li>
+      <li>Post-Quantum Cryptography</li>
+      <li>AI</li>
+      <li>Linux</li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>Featured Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <h3><a href="https://github.com/elisondsaraujo/App-backend-em-Kotlin">Vendi</a></h3>
+        <p>Sales management app in production: login (email, Google, Apple), CSV/Excel import and export, and OneDrive sync.</p>
+        <div class="stack">Kotlin · Ktor · SQLite</div>
+        <div class="links"><a href="https://github.com/elisondsaraujo/App-backend-em-Kotlin">Repository →</a></div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/elisondsaraujo/fluxo">Fluxo</a></h3>
+        <p>Kanban board app (Trello-style) with drag-and-drop cards, columns, and a medical clinic board template.</p>
+        <div class="stack">Kotlin · Ktor · Postgres (Neon)</div>
+        <div class="links">
+          <a href="https://github.com/elisondsaraujo/fluxo">Repository →</a>
+          <a href="https://fluxo-elisonaraujos-projects.vercel.app">Live app →</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/elisondsaraujo/criptografia-pos-quantica">criptografia-pos-quantica</a></h3>
+        <p>Post-quantum cryptography in Kotlin: hybrid X25519 + ML-KEM-768 key exchange with AES-256-GCM and ML-DSA-65 signatures.</p>
+        <div class="stack">Kotlin · Bouncy Castle</div>
+        <div class="links"><a href="https://github.com/elisondsaraujo/criptografia-pos-quantica">Repository →</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>Descomplica Faculdade Digital</strong> — Analysis and Systems Development. Expected completion: 2028.</p>
+  </section>
+
+  <footer>
+    <p>Building reliable, maintainable, and secure software.</p>
+    <p><a href="https://github.com/elisondsaraujo">github.com/elisondsaraujo</a></p>
+  </footer>
+</div>
+</body>
+</html>
