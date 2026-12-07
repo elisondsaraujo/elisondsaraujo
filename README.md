@@ -24,6 +24,7 @@ I am currently expanding my expertise in Spring Boot, relational databases, appl
 
 - **[Vendi](https://github.com/elisondsaraujo/App-backend-em-Kotlin)** — Sales management app in production: Kotlin + Ktor + SQLite, with login (email, Google, Apple), CSV/Excel import and export, and OneDrive sync.
 - **[criptografia-pos-quantica](https://github.com/elisondsaraujo/criptografia-pos-quantica)** — Post-quantum cryptography in Kotlin: hybrid X25519 + ML-KEM-768 key exchange with AES-256-GCM and ML-DSA-65 signatures (Bouncy Castle).
+- **[Fluxo](https://github.com/elisondsaraujo/fluxo)** — Kanban board app (Trello-style): Kotlin + Ktor + Postgres (Neon), with drag-and-drop cards, columns and a medical clinic board template. Live at [fluxo-elisonaraujos-projects.vercel.app](https://fluxo-elisonaraujos-projects.vercel.app).
 
 ## Technical Skills
 
